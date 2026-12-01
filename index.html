@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solenne Shades – Sunglasses with UV400 protection</title>
+<meta name="description" content="Polarized, UV400 sunglasses designed in India. Free shipping over ₹1,999 and 30-day returns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10282f;--sky:#e6f0f3;--paper:#fff;--sun:#ff6a2b;--sun-d:#d9511a;--mute:#5a6f76;--line:#cfdde2;
+--head:'Bricolage Grotesque','Trebuchet MS',sans-serif;--body:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--sky);line-height:1.55}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);line-height:1.05}
+.btn{display:inline-block;background:var(--sun);color:#fff;font-weight:700;padding:14px 26px;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--sun-d)}
+.btn.alt{background:var(--ink)}
+.btn.alt:hover{background:#000}
+header{position:sticky;top:0;z-index:20;background:rgba(230,240,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:var(--head);font-weight:800;font-size:1.35rem}
+nav{display:flex;gap:26px;font-weight:500}
+nav a:hover{color:var(--sun-d)}
+.cartbtn{display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:9px 18px;border-radius:999px;font-weight:700}
+.cartbtn span{background:var(--sun);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.8rem}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center;padding:56px 0 70px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);font-weight:800;letter-spacing:-.03em}
+.hero p{margin:20px 0 28px;max-width:44ch;color:var(--mute);font-size:1.1rem}
+.stage{background:radial-gradient(circle at 70% 25%,#ffd9a8 0,#ffb36b 22%,#ff8f5a 48%,#e86a47 100%);border-radius:36px;padding:28px 20px 22px;position:relative;overflow:hidden}
+.stage svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 18px rgba(16,40,47,.3))}
+.swatches{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.sw{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.88);padding:6px 14px 6px 6px;border-radius:999px;font-size:.88rem;font-weight:500}
+.sw i{width:22px;height:22px;border-radius:50%;display:block;border:2px solid #fff}
+.sw[aria-pressed=true]{background:var(--ink);color:#fff}
+/* benefits */
+.perks{background:var(--ink);color:#fff}
+.perks .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:28px;padding-bottom:28px}
+.perks b{display:block;font-family:var(--head);font-size:1.1rem}
+.perks small{color:#a8c0c7}
+/* shop */
+section{padding:72px 0}
+.shophead{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:28px}
+.shophead h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.02em}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{padding:8px 18px;border-radius:999px;border:1.5px solid var(--ink);font-weight:500}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--paper);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .pic{background:var(--tint);padding:26px 18px;position:relative}
+.card .tag{position:absolute;top:12px;left:12px;background:var(--ink);color:#fff;font-size:.75rem;padding:3px 10px;border-radius:999px}
+.card .info{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.2rem;font-weight:600}
+.card .meta{color:var(--mute);font-size:.9rem}
+.price{display:flex;gap:10px;align-items:baseline;margin-top:auto;padding-top:8px}
+.price b{font-size:1.2rem}
+.price s{color:var(--mute);font-size:.9rem}
+.card .add{margin-top:10px;background:var(--ink);color:#fff;border-radius:999px;padding:11px;font-weight:700;transition:background .2s}
+.card .add:hover{background:var(--sun-d)}
+/* proof */
+.proof{background:var(--paper)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
+.quotes figure{border-left:4px solid var(--sun);padding-left:18px}
+.quotes blockquote{font-size:1.05rem}
+.quotes figcaption{margin-top:10px;color:var(--mute);font-size:.9rem}
+.proof h2,.news h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.02em}
+/* newsletter */
+.news .box{background:var(--sun);color:#fff;border-radius:32px;padding:48px;display:flex;justify-content:space-between;gap:28px;align-items:center;flex-wrap:wrap}
+.news form{display:flex;gap:10px;flex-wrap:wrap}
+.news input{padding:14px 20px;border-radius:999px;border:0;min-width:260px;font:inherit}
+.news .btn{background:var(--ink)}
+.msg{width:100%;font-weight:500}
+footer.foot{background:var(--ink);color:#a8c0c7;padding:34px 0;font-size:.92rem}
+footer.foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+/* drawer + modal */
+.veil{position:fixed;inset:0;background:rgba(16,40,47,.55);opacity:0;pointer-events:none;transition:opacity .25s;z-index:30}
+.veil.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:#fff;z-index:40;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer header{position:static;display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:#fff}
+.drawer h2{font-size:1.4rem}
+.items{flex:1;overflow:auto;padding:0 22px}
+.empty{color:var(--mute);padding:30px 0}
+.row{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.row .th{background:var(--tint);border-radius:12px;padding:8px}
+.row h4{font-size:1rem}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-top:6px}
+.qty button{width:30px;height:30px;font-weight:700}
+.qty span{min-width:24px;text-align:center}
+.rm{color:var(--mute);font-size:.85rem;text-decoration:underline}
+.foot2{padding:18px 22px 24px;border-top:1px solid var(--line)}
+.line{display:flex;justify-content:space-between;margin-bottom:6px}
+.ship{font-size:.88rem;color:var(--mute);margin-bottom:12px}
+.bar2{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:6px}
+.bar2 i{display:block;height:100%;background:var(--sun);width:0;transition:width .3s}
+.foot2 .btn{width:100%;text-align:center}
+.foot2 .btn[disabled]{opacity:.4;cursor:not-allowed}
+.modal{position:fixed;inset:0;display:none;place-items:center;z-index:50;padding:16px}
+.modal.on{display:grid}
+.modal form,.modal .done{background:#fff;border-radius:24px;padding:30px;width:min(480px,100%);max-height:92vh;overflow:auto}
+.modal h2{font-size:1.7rem;margin-bottom:6px}
+.modal label{display:block;font-weight:500;font-size:.9rem;margin-top:14px}
+.modal input,.modal select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.modal .btn{width:100%;margin-top:22px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;z-index:60;transition:transform .3s}
+.toast.on{transform:translate(-50%,0)}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.perks .wrap{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}}
+@media(max-width:560px){nav{display:none}.grid{gap:12px}.card .info{padding:12px}.two{grid-template-columns:1fr}.news .box{padding:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="logo">Solenne Shades</a>
+    <nav aria-label="Main"><a href="#shop">Shop</a><a href="#reviews">Reviews</a><a href="#join">Newsletter</a></nav>
+    <button class="cartbtn" id="openCart" aria-label="Open cart">Cart <span id="count">0</span></button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>See the day in better light.</h1>
+      <p>Polarized lenses, UV400 protection and lightweight frames built for Indian summers. Pick a lens tint and try it on.</p>
+      <a class="btn" href="#shop">Shop sunglasses</a>
+    </div>
+    <div class="stage">
+      <div id="heroGlasses"></div>
+      <div class="swatches" id="swatches" role="group" aria-label="Lens tint"></div>
+    </div>
+  </div>
+
+  <div class="perks"><div class="wrap">
+    <div><b>UV400 protection</b><small>Blocks 100% of UVA and UVB</small></div>
+    <div><b>Polarized lenses</b><small>Cuts glare on roads and water</small></div>
+    <div><b>Free shipping</b><small>On orders above ₹1,999</small></div>
+    <div><b>30-day returns</b><small>Free exchange on any pair</small></div>
+  </div></div>
+
+  <section id="shop"><div class="wrap">
+    <div class="shophead">
+      <h2>The collection</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter by style"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div></section>
+
+  <section class="proof" id="reviews"><div class="wrap">
+    <h2>Worn daily, loved daily</h2>
+    <div class="quotes">
+      <figure><blockquote>Driving into the sun on the Mysuru highway, zero squint. The polarization is real.</blockquote><figcaption>Arjun, Bengaluru</figcaption></figure>
+      <figure><blockquote>Light enough that I forget I'm wearing them on long beach days.</blockquote><figcaption>Meera, Goa</figcaption></figure>
+      <figure><blockquote>Exchange was sorted in two days when I wanted a different size.</blockquote><figcaption>Kabir, Pune</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="news" id="join"><div class="wrap">
+    <div class="box">
+      <div><h2>Get 10% off your first pair</h2><p>Join the list for new drops and offers.</p></div>
+      <form id="newsForm">
+        <input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email address" required>
+        <button class="btn" type="submit">Get my code</button>
+        <p class="msg" id="newsMsg" role="status"></p>
+      </form>
+    </div>
+  </div></section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© 2026 Solenne Shades. All rights reserved.</span><span>support@solenneshades.example</span></div></footer>
+
+<div class="veil" id="veil"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <header><h2>Your cart</h2><button id="closeCart" aria-label="Close cart" style="font-size:1.6rem">×</button></header>
+  <div class="items" id="items"></div>
+  <div class="foot2">
+    <div class="line"><span>Subtotal</span><b id="sub">₹0</b></div>
+    <div class="ship" id="shipMsg"></div>
+    <button class="btn" id="checkout" disabled>Checkout</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal">
+  <form id="payForm">
+    <h2>Checkout</h2>
+    <p id="payTotal" style="color:var(--mute)"></p>
+    <label>Full name<input name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Phone<input type="tel" name="phone" required pattern="[0-9]{10}" title="10-digit mobile number" autocomplete="tel"></label>
+    <label>Address<input name="addr" required autocomplete="street-address"></label>
+    <div class="two">
+      <label>City<input name="city" required></label>
+      <label>PIN code<input name="pin" required pattern="[0-9]{6}" title="6-digit PIN code"></label>
+    </div>
+    <label>Payment method
+      <select name="pay"><option>UPI</option><option>Card</option><option>Cash on delivery</option></select>
+    </label>
+    <button class="btn" type="submit">Place order</button>
+    <button class="btn alt" type="button" id="cancelPay">Back to cart</button>
+  </form>
+  <div class="done" id="done" hidden>
+    <h2>Order placed</h2>
+    <p id="doneMsg" style="margin:10px 0"></p>
+    <button class="btn" id="closeDone" type="button">Continue shopping</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ---------- data ---------- */
+var PRODUCTS=[
+ {id:1,name:"Marina Aviator",style:"Aviator",price:1799,old:2499,frame:"#c9a24a",lens:"#2f4a3a",tint:"#f6ecd2",tag:"Bestseller"},
+ {id:2,name:"Delhi Wayfarer",style:"Wayfarer",price:1499,old:1999,frame:"#1d1d1f",lens:"#262a30",tint:"#e2e6ea"},
+ {id:3,name:"Cove Round",style:"Round",price:1699,old:2299,frame:"#8a4b2a",lens:"#5b3a28",tint:"#f3e1d3",tag:"New"},
+ {id:4,name:"Ridge Sport",style:"Sport",price:2299,old:2999,frame:"#ff6a2b",lens:"#1e3a5f",tint:"#ffe3d3"},
+ {id:5,name:"Lagoon Aviator",style:"Aviator",price:1899,old:2599,frame:"#9aa5ad",lens:"#2d6a8a",tint:"#dcebf2"},
+ {id:6,name:"Kochi Wayfarer",style:"Wayfarer",price:1599,old:2199,frame:"#2e6a4f",lens:"#3a4a2a",tint:"#dcefe4",tag:"New"},
+ {id:7,name:"Opal Round",style:"Round",price:1999,old:2699,frame:"#d9b8c4",lens:"#7a4a6a",tint:"#f7e6ec"},
+ {id:8,name:"Trail Sport",style:"Sport",price:2499,old:3299,frame:"#1d1d1f",lens:"#b8341c",tint:"#f1dcd6",tag:"Bestseller"}
+];
+var TINTS=[{n:"Smoke",c:"#2b2f36"},{n:"Forest",c:"#2f5a40"},{n:"Ocean",c:"#2d6a8a"},{n:"Amber",c:"#9a5a1c"}];
+var FREE_SHIP=1999, SHIP_FEE=99;
+var cart=[];
+try{cart=JSON.parse(localStorage.getItem("solenne-cart")||"[]")}catch(e){cart=[]}
+
+/* ---------- helpers ---------- */
+function $(id){return document.getElementById(id)}
+function inr(n){return "₹"+n.toLocaleString("en-IN")}
+function glasses(style,frame,lens,idp){
+  var l="<defs><linearGradient id='g"+idp+"' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#fff' stop-opacity='.55'/><stop offset='.4' stop-color='#fff' stop-opacity='0'/></linearGradient></defs>";
+  var shapes={
+   Aviator:["M20 40 Q20 28 55 28 Q95 28 90 60 Q85 92 52 88 Q22 84 20 40Z","M210 40 Q210 28 175 28 Q135 28 140 60 Q145 92 178 88 Q208 84 210 40Z"],
+   Wayfarer:["M18 34 L92 34 Q96 70 80 82 Q50 92 28 78 Q16 66 18 34Z","M212 34 L138 34 Q134 70 150 82 Q180 92 202 78 Q214 66 212 34Z"],
+   Round:["M55 24 a34 34 0 1 0 .1 0Z","M175 24 a34 34 0 1 0 .1 0Z"],
+   Sport:["M14 38 Q14 30 40 30 L98 34 Q100 70 80 80 Q44 92 22 74 Q12 62 14 38Z","M216 38 Q216 30 190 30 L132 34 Q130 70 150 80 Q186 92 208 74 Q218 62 216 38Z"]
+  }[style];
+  var s="<svg viewBox='0 0 230 110' role='img' aria-label='"+style+" sunglasses' xmlns='http://www.w3.org/2000/svg'>"+l;
+  s+="<path d='M92 48 Q115 36 138 48' fill='none' stroke='"+frame+"' stroke-width='7' stroke-linecap='round'/>";
+  s+="<path d='M18 40 L4 34 M212 40 L226 34' stroke='"+frame+"' stroke-width='7' stroke-linecap='round'/>";
+  shapes.forEach(function(d){
+    s+="<path d='"+d+"' fill='"+lens+"' stroke='"+frame+"' stroke-width='7' stroke-linejoin='round' class='lens'/>";
+    s+="<path d='"+d+"' fill='url(#g"+idp+")'/>";
+  });
+  return s+"</svg>";
+}
+function toast(m){var t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove("on")},1800)}
+
+/* ---------- hero ---------- */
+function setHero(i){
+  $("heroGlasses").innerHTML=glasses("Aviator","#10282f",TINTS[i].c,"h");
+  var b=$("swatches").children;for(var k=0;k<b.length;k++)b[k].setAttribute("aria-pressed",k===i);
+}
+TINTS.forEach(function(t,i){
+  var b=document.createElement("button");b.className="sw";
+  b.innerHTML="<i style='background:"+t.c+"'></i>"+t.n;
+  b.onclick=function(){setHero(i)};$("swatches").appendChild(b);
+});
+setHero(0);
+
+/* ---------- shop ---------- */
+var filter="All";
+var styles=["All","Aviator","Wayfarer","Round","Sport"];
+styles.forEach(function(s){
+  var b=document.createElement("button");b.textContent=s;
+  b.onclick=function(){filter=s;renderGrid();[].forEach.call($("filters").children,function(x){x.setAttribute("aria-pressed",x.textContent===s)})};
+  b.setAttribute("aria-pressed",s==="All");$("filters").appendChild(b);
+});
+function renderGrid(){
+  $("grid").innerHTML=PRODUCTS.filter(function(p){return filter==="All"||p.style===filter}).map(function(p){
+    var off=Math.round((1-p.price/p.old)*100);
+    return "<article class='card' style='--tint:"+p.tint+"'><div class='pic'>"+(p.tag?"<span class='tag'>"+p.tag+"</span>":"")+glasses(p.style,p.frame,p.lens,p.id)+"</div>"+
+    "<div class='info'><h3>"+p.name+"</h3><div class='meta'>"+p.style+" · Polarized · UV400</div>"+
+    "<div class='price'><b>"+inr(p.price)+"</b><s>"+inr(p.old)+"</s><small>"+off+"% off</small></div>"+
+    "<button class='add' data-id='"+p.id+"'>Add to cart</button></div></article>";
+  }).join("");
+}
+$("grid").addEventListener("click",function(e){
+  var b=e.target.closest(".add");if(!b)return;
+  add(+b.dataset.id);
+});
+renderGrid();
+
+/* ---------- cart ---------- */
+function save(){try{localStorage.setItem("solenne-cart",JSON.stringify(cart))}catch(e){}}
+function find(id){return PRODUCTS.filter(function(p){return p.id===id})[0]}
+function add(id){
+  var it=cart.filter(function(c){return c.id===id})[0];
+  if(it)it.q++;else cart.push({id:id,q:1});
+  save();renderCart();toast(find(id).name+" added to cart");
+}
+function subtotal(){return cart.reduce(function(s,c){return s+find(c.id).price*c.q},0)}
+function renderCart(){
+  var n=cart.reduce(function(s,c){return s+c.q},0);$("count").textContent=n;
+  var sub=subtotal();$("sub").textContent=inr(sub);
+  $("checkout").disabled=!n;
+  if(!n){$("items").innerHTML="<p class='empty'>Your cart is empty. Add a pair from the collection.</p>";$("shipMsg").textContent="";return}
+  $("items").innerHTML=cart.map(function(c){
+    var p=find(c.id);
+    return "<div class='row'><div class='th' style='--tint:"+p.tint+"'>"+glasses(p.style,p.frame,p.lens,"c"+p.id)+"</div>"+
+    "<div><h4>"+p.name+"</h4><div class='qty'><button data-a='dec' data-id='"+p.id+"' aria-label='Decrease quantity'>−</button><span>"+c.q+"</span><button data-a='inc' data-id='"+p.id+"' aria-label='Increase quantity'>+</button></div></div>"+
+    "<div style='text-align:right'><b>"+inr(p.price*c.q)+"</b><br><button class='rm' data-a='rm' data-id='"+p.id+"'>Remove</button></div></div>";
+  }).join("");
+  var left=FREE_SHIP-sub;
+  $("shipMsg").innerHTML=(left>0?"Add "+inr(left)+" more for free shipping (otherwise "+inr(SHIP_FEE)+").":"You've unlocked free shipping.")+"<div class='bar2'><i style='width:"+Math.min(100,sub/FREE_SHIP*100)+"%'></i></div>";
+}
+$("items").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-a]");if(!b)return;
+  var id=+b.dataset.id,it=cart.filter(function(c){return c.id===id})[0],a=b.dataset.a;
+  if(a==="inc")it.q++;
+  if(a==="dec")it.q--;
+  if(a==="rm"||it.q<1)cart=cart.filter(function(c){return c.id!==id});
+  save();renderCart();
+});
+function drawer(open){
+  $("drawer").classList.toggle("on",open);$("veil").classList.toggle("on",open);
+  $("drawer").setAttribute("aria-hidden",!open);
+  if(open)$("closeCart").focus();
+}
+$("openCart").onclick=function(){drawer(true)};
+$("closeCart").onclick=function(){drawer(false)};
+$("veil").onclick=function(){drawer(false)};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){drawer(false);$("modal").classList.remove("on")}});
+
+/* ---------- checkout ---------- */
+function total(){var s=subtotal();return s+(s>=FREE_SHIP||!s?0:SHIP_FEE)}
+$("checkout").onclick=function(){
+  drawer(false);
+  $("payForm").hidden=false;$("done").hidden=true;
+  $("payTotal").textContent="Order total: "+inr(total())+(subtotal()>=FREE_SHIP?" (free shipping)":" (includes "+inr(SHIP_FEE)+" shipping)");
+  $("modal").classList.add("on");
+};
+$("cancelPay").onclick=function(){$("modal").classList.remove("on");drawer(true)};
+$("payForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=e.target,id="SS"+Date.now().toString().slice(-6);
+  $("doneMsg").textContent="Thanks, "+f.name.value.split(" ")[0]+". Order "+id+" for "+inr(total())+" is confirmed. A receipt will be sent to "+f.email.value+".";
+  cart=[];save();renderCart();f.reset();
+  $("payForm").hidden=true;$("done").hidden=false;
+});
+$("closeDone").onclick=function(){$("modal").classList.remove("on");location.hash="#shop"};
+
+/* ---------- newsletter ---------- */
+$("newsForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  $("newsMsg").textContent="Thanks. Use code SUN10 at checkout for 10% off your first pair.";
+  e.target.reset();
+});
+
+renderCart();
+</script>
+</body>
+</html>
